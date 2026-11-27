@@ -2,7 +2,7 @@
 
 **ESP / UCAD — L3 GLSI — 2026-2027** · Encadrant : Dr. GUEYE
 
-Réalisé par **Moussa Ndioukh FAYE** et **Seynabou CISSE**.
+Réalisé par **Seynabou CISSE**.
 
 | TP | Rapport |
 |---|---|
