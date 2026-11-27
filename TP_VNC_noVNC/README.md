@@ -1,16 +1,51 @@
-# Rapport de travaux pratiques — Configuration et utilisation de VNC et noVNC
+<div align="center">
 
-**Université Cheikh Anta Diop de Dakar**
-**École Supérieure Polytechnique (ESP) — Département Génie Informatique**
-Année universitaire 2026-2027 — Licence 3, option GLSI
-Cours : Services Réseaux Avancés
+<table>
+  <tr>
+    <td align="center" width="140"><img src="assets/ucad.png" alt="Logo UCAD" width="110"></td>
+    <td align="center">
+      <b>Université Cheikh Anta Diop de Dakar</b><br>
+      <b>École Supérieure Polytechnique</b><br>
+      Département Génie Informatique<br>
+      <sub>L3 GLSI — Services Réseaux Avancés</sub>
+    </td>
+    <td align="center" width="140"><img src="assets/esp.png" alt="Logo ESP" width="105"></td>
+  </tr>
+</table>
 
-- **Professeur :** Dr Keba GUEYE
-- **Étudiante :** Seynabou CISSE
-- **Classe :** L3-GLSI-C
-- **Machine de TP :** Ubuntu Server 24.04 (VirtualBox) – compte `seynabouu`
+# TP : Configuration et utilisation de VNC et noVNC
+
+**Prise en main distante sous XFCE, accès Web par noVNC et sécurisation par tunnel SSH**
+
+![Ubuntu](https://img.shields.io/badge/Serveur-Ubuntu%2024.04%20LTS-E95420?logo=ubuntu&logoColor=white)
+![TigerVNC](https://img.shields.io/badge/VNC-TigerVNC%20%3A1-1E6FBF)
+![XFCE](https://img.shields.io/badge/Bureau-XFCE-3C6EB4)
+![noVNC](https://img.shields.io/badge/noVNC-websockify%20%3A6080-2E8B57)
+![SSH](https://img.shields.io/badge/S%C3%A9curisation-Tunnel%20SSH-0066CC)
+
+| Réalisé par | Sous la direction de | Classe | Année universitaire |
+|:---:|:---:|:---:|:---:|
+| **Seynabou CISSE** | **Dr Keba GUEYE** | L3-GLSI-C | 2026 – 2027 |
+
+**Machine de TP :** Ubuntu Server 24.04 (VirtualBox) – compte `seynabouu`
+
+</div>
 
 ---
+
+## Sommaire
+
+1. [Objectif et environnement du TP](#objectif)
+2. [Partie 1 — Installation et configuration du serveur VNC](#partie-1)
+3. [Partie 2 — Connexion depuis une machine cliente](#partie-2)
+4. [Partie 3 — Sécurisation de la connexion VNC avec un tunnel SSH](#partie-3)
+5. [Partie 4 — Accès noVNC via un navigateur web](#partie-4)
+6. [Questions de réflexion](#questions)
+7. [Conclusion](#conclusion)
+
+---
+
+<a id="objectif"></a>
 
 ## Objectif et environnement du TP
 
@@ -27,6 +62,8 @@ Configurer un serveur VNC sur une machine Linux pour permettre une prise de cont
 | 6080 | noVNC / websockify |
 
 ---
+
+<a id="partie-1"></a>
 
 ## I. Partie 1 : Installation et configuration du serveur VNC
 
@@ -136,6 +173,8 @@ Le serveur démarre sur le port 5901 pour le display :1.
 
 ---
 
+<a id="partie-2"></a>
+
 ## II. Partie 2 : Connexion depuis une machine cliente
 
 ### Étape 2.1 — Client VNC
@@ -202,6 +241,8 @@ Le bureau XFCE du serveur s'affiche dans la fenêtre du client. Les interactions
 
 ---
 
+<a id="partie-3"></a>
+
 ## III. Partie 3 : Sécurisation de la connexion VNC avec un tunnel SSH
 
 ### Étape 3.1 — Configuration du tunnel SSH
@@ -237,6 +278,8 @@ Les journaux du service SSH sur le serveur montrent la connexion de l'utilisateu
 *Figure 15 – Journaux SSH sur le serveur*
 
 ---
+
+<a id="partie-4"></a>
 
 ## IV. Partie 4 : Accès noVNC via un navigateur web
 
@@ -356,6 +399,8 @@ Les services lancés à la main (`vncserver :1` et `novnc_proxy`) ne redémarren
 
 ---
 
+<a id="questions"></a>
+
 ## V. Questions de réflexion
 
 ### Question 1 — Utilité de websockify
@@ -381,6 +426,14 @@ noVNC est un client écrit en HTML5 et JavaScript qui s'exécute dans le navigat
 
 ---
 
+<a id="conclusion"></a>
+
 ## Conclusion
 
 Ce TP a permis d'installer et de configurer un serveur VNC (TigerVNC) avec le bureau XFCE sur Ubuntu Server, de s'y connecter depuis un client Windows, puis de rendre ce même bureau accessible depuis un navigateur grâce à noVNC et websockify. VNC et noVNC ne chiffrent pas le trafic par eux-mêmes : le tunnel SSH apporte la confidentialité nécessaire dans les deux cas.
+
+---
+
+<div align="center">
+<sub>ESP / UCAD — L3 GLSI · Services Réseaux Avancés · 2026 – 2027</sub>
+</div>

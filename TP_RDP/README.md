@@ -1,16 +1,49 @@
-# Rapport de travaux pratiques — Configuration et utilisation de Remote Desktop Protocol (RDP)
+<div align="center">
 
-**Université Cheikh Anta Diop de Dakar**
-**École Supérieure Polytechnique (ESP) — Département Génie Informatique**
-Année universitaire 2026-2027 — Licence 3, option GLSI
-Cours : Services Réseaux Avancés
+<table>
+  <tr>
+    <td align="center" width="140"><img src="assets/ucad.png" alt="Logo UCAD" width="110"></td>
+    <td align="center">
+      <b>Université Cheikh Anta Diop de Dakar</b><br>
+      <b>École Supérieure Polytechnique</b><br>
+      Département Génie Informatique<br>
+      <sub>L3 GLSI — Services Réseaux Avancés</sub>
+    </td>
+    <td align="center" width="140"><img src="assets/esp.png" alt="Logo ESP" width="105"></td>
+  </tr>
+</table>
 
-- **Professeur :** Dr Keba GUEYE
-- **Étudiante :** Seynabou CISSE
-- **Classe :** L3-GLSI-C
-- **Machine de TP :** Windows 11 Pro (serveur RDP) – Ubuntu Server sous VirtualBox (client)
+# TP : Configuration et utilisation du protocole RDP
+
+**Accès distant au bureau Windows, client Remmina et serveur RDP de VirtualBox**
+
+![Windows](https://img.shields.io/badge/Serveur-Windows%2011%20Pro-0078D6?logo=windows&logoColor=white)
+![Ubuntu](https://img.shields.io/badge/Client-Ubuntu%20Server%2024.04-E95420?logo=ubuntu&logoColor=white)
+![RDP](https://img.shields.io/badge/RDP-TCP%2FUDP%203389-0078D6)
+![Remmina](https://img.shields.io/badge/Remmina-Client%20RDP-2AA849)
+
+| Réalisé par | Sous la direction de | Classe | Année universitaire |
+|:---:|:---:|:---:|:---:|
+| **Seynabou CISSE** | **Dr Keba GUEYE** | L3-GLSI-C | 2026 – 2027 |
+
+**Machine de TP :** Windows 11 Pro (serveur RDP) – Ubuntu Server sous VirtualBox (client)
+
+</div>
 
 ---
+
+## Sommaire
+
+1. [Objectif et environnement du TP](#objectif)
+2. [Partie 1 — Activer le Bureau à distance sur le serveur Windows](#partie-1)
+3. [Partie 2 — Connexion au serveur RDP depuis un client Windows](#partie-2)
+4. [Partie 3 — Connexion au serveur RDP depuis un client Linux](#partie-3)
+5. [Partie 4 — Activation du service RDP sous VirtualBox](#partie-4)
+6. [Conclusion](#conclusion)
+
+---
+
+<a id="objectif"></a>
 
 ## Objectif et environnement du TP
 
@@ -24,6 +57,8 @@ Configurer et utiliser RDP pour accéder à un ordinateur Windows à distance de
 Passerelle du réseau : 192.168.1.1.
 
 ---
+
+<a id="partie-1"></a>
 
 ## I. Partie 1 : Activer le Bureau à distance sur le serveur Windows
 
@@ -106,6 +141,8 @@ Le service RDP écoute bien sur le port 3389, en TCP et en UDP.
 
 ---
 
+<a id="partie-2"></a>
+
 ## II. Partie 2 : Connexion au serveur RDP depuis un client Windows
 
 ### Étape 2.1 — Ouverture de l'outil de connexion
@@ -135,6 +172,8 @@ Le bouton Afficher les options permet de régler :
 - **Expérience :** qualité de connexion selon la bande passante disponible.
 
 ---
+
+<a id="partie-3"></a>
 
 ## III. Partie 3 : Connexion au serveur RDP depuis un client Linux
 
@@ -215,6 +254,8 @@ Une fois connecté, le bureau Windows du serveur s'affiche dans Remmina. Les app
 
 ---
 
+<a id="partie-4"></a>
+
 ## IV. Partie 4 : Activation du service RDP sous VirtualBox
 
 ### Étape 4.1 — Extension Pack
@@ -246,6 +287,14 @@ La VM est démarrée, puis la connexion se fait depuis `mstsc` avec l'adresse de
 
 ---
 
+<a id="conclusion"></a>
+
 ## Conclusion
 
 Ce TP a permis de configurer un serveur RDP sur Windows 11 Pro, de vérifier son bon fonctionnement (service à l'écoute sur le port 3389, règles de pare-feu actives) et de s'y connecter depuis un client Linux avec Remmina. Il a aussi montré l'importance du réseau (même sous-réseau), du pare-feu et de l'authentification pour un accès distant sécurisé.
+
+---
+
+<div align="center">
+<sub>ESP / UCAD — L3 GLSI · Services Réseaux Avancés · 2026 – 2027</sub>
+</div>
