@@ -184,5 +184,5 @@ sudo mysql -e "SELECT INET_NTOA(address) AS ip, HEX(hwaddr) AS mac, expire FROM 
 
 ## Conclusion
 
-L’infrastructure demandée est en place : un serveur DHCP Kea et deux clients (Client1 et une machine Debian) reliés par le réseau interne intnet. Les deux clients ont reçu automatiquement leur adresse IP dans la plage 192.168.10.100 – 192.168.10.200, et la base MariaDB du serveur conserve pour chacun l’adresse IP, l’adresse MAC et la date d’expiration du bail. La configuration détaillée de Kea, de MariaDB et de l’API REST est décrite dans le rapport « Service DHCP avec Kea ».
+L’infrastructure demandée est en place : un serveur DHCP Kea et deux clients (Client1 et une machine Debian) reliés par le réseau interne intnet. Les deux clients ont reçu automatiquement leur adresse IP dans la plage 192.168.10.100 – 192.168.10.200, et la base MariaDB du serveur conserve pour chacun l’adresse IP, l’adresse MAC et la date d’expiration du bail. La configuration détaillée de Kea, de MariaDB et de l’API REST est décrite dans le rapport « DHCP ».
 

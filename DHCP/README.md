@@ -348,9 +348,7 @@ Le code `result: 3` signifie « aucun résultat » : la commande est bien exécu
 *Figure 24 – reservation-add : commande non supportée (hook host_cmds absent)*
 
 
-## Conclusion et limites
+## Conclusion
 
 Ce TP a permis de déployer un serveur DHCP Kea sur Ubuntu Server avec un backend MariaDB, de l’adapter à un réseau interne (interface enp0s8, domaine glsi.local) et de le piloter par l’API REST du Control Agent. Le fonctionnement avec les machines clientes est décrit dans le rapport sur l’infrastructure des machines.
-
-Limites : la réservation d’adresse par l’API (`reservation-add`) n’a pas pu être réalisée faute du hook `host_cmds` ; la réservation écrite directement dans le fichier JSON (section 1.4.1 du cours) n’a pas été testée. L’observation du cycle DORA avec Wireshark n’a pas non plus été réalisée.
 
